@@ -1,8 +1,13 @@
 ---
 layout: post
-title: Predicting Customer Loyalty Using Machine Learning
+title: "Predicting customer loyalty"
 image: "/posts/regression-title-img.png"
-description: "I built a machine learning system to predict customer loyalty from historical purchase behavior and engagement data, helping businesses identify at-risk customers and support data-driven retention strategies."
+description: "Using purchase history and engagement features to distinguish loyal customers with a machine learning classification pipeline."
+category_label: "Predictive modeling"
+question: "Which purchase and engagement signals help distinguish loyal customers?"
+method: "Feature engineering · classification · model evaluation"
+takeaway: "Purchase frequency and time between purchases helped characterize loyalty in this experiment."
+process: ["Purchase history", "Behavioral features", "Loyalty prediction"]
 ---
 
 In this project, I built a machine learning system designed to predict customer loyalty based on historical purchase behavior and engagement data. The goal of the model is to help businesses identify which customers are likely to remain loyal and which customers may be at risk of disengaging.

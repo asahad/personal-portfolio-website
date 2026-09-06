@@ -3,7 +3,7 @@ layout: post
 title: "Understanding the Bias-Variance Trade-off"
 type: blog
 tags: [Machine Learning, Statistics, Python, Data Science]
-description: "A clear, visual explanation of one of the most important concepts in machine learning -and exactly what to do when your model gets it wrong."
+description: "Using learning curves to distinguish underfitting from overfitting."
 cover: "linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%)"
 cover_icon: "⚖️"
 ---

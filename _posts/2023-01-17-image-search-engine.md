@@ -1,15 +1,18 @@
 ---
 layout: post
-title: Building a Scalable Visual Search Engine Using Self-Supervised Vision Transformers
+title: "Finding similar images with VGG16"
 image: "/posts/dl-search-engine-title-img.png"
-description: "I built a deep learning–powered visual product search system that allows users to upload an image and retrieve visually similar products from a catalog using VGG16 embeddings and cosine similarity."
+description: "A visual search prototype using VGG16 embeddings and cosine similarity to retrieve similar shoes from a 300-image catalog."
+featured: true
+category_label: "Computer vision"
+question: "Can a photograph find the right shoes when words fall short?"
+method: "VGG16 embeddings · cosine distance · nearest neighbors"
+takeaway: "The saved searches retrieve similar shapes and colors. Searching a larger catalog remains a next step."
 ---
 
-In this project, I built a deep learning–powered visual product search system that allows users to upload an image and retrieve visually similar products from a catalog.
+I built a visual search prototype for a catalog of 300 shoe images. A pretrained VGG16 network converts each image into an embedding, and nearest-neighbor search retrieves similar products using cosine distance.
 
-Traditional e-commerce search relies heavily on text queries, but customers often struggle to describe products using keywords. Visual search solves this problem by enabling users to search with images instead of text, dramatically improving product discovery.
-
-This project demonstrates how deep visual embeddings combined with vector similarity search can power scalable visual search systems similar to those used by companies such as Amazon, Pinterest, and Google Lens.
+The examples below show what the prototype retrieved for two query photographs. The final section outlines the additional work needed for a larger production system.
 
 ---
 

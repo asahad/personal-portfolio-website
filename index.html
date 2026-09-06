@@ -2,222 +2,152 @@
 layout: home
 ---
 
-<!-- INTRO -->
-<section id="about" class="section-hero">
-  <div class="container">
-
-    <div class="intro-wrap">
-      <div class="intro-text">
-        <h1 class="intro-name">Alhassan Sahad.</h1>
-        <p class="intro-tagline">I like to train machine learning and deep learning models on large datasets 🧠</p>
-        <p class="intro-bio">
-          Alhassan Sahad is a Data Scientist based in Seattle with over 3 years of experience. He currently
-          works at Weyerhaeuser, where he builds machine learning and deep learning models on 100M+ record
-          SQL databases to solve business problems and drive strategic decisions. He previously served as a
-          Data Scientist at NASA Marshall Space Flight Center, where he analyzed terabyte-scale datasets and
-          built TensorFlow classification models for wildfire behavior analysis. He holds an M.S. in Data
-          Science and Analytics from the University of Missouri-Columbia.
-        </p>
-        <p class="intro-meta">
-          Seattle, WA &nbsp;·&nbsp;
-          <a href="mailto:alhassansahad24@gmail.com">alhassansahad24@gmail.com</a> &nbsp;·&nbsp;
-          <a href="https://github.com/asahad" target="_blank" rel="noopener">github.com/asahad</a>
-        </p>
-      </div>
-      <img src="{{ site.avatar_image }}" alt="Alhassan Sahad" class="intro-photo">
+<section class="intro container" id="about" aria-labelledby="intro-title">
+  <div class="intro-copy">
+    <p class="eyebrow">Data scientist <span aria-hidden="true">/</span> Seattle, WA</p>
+    <h1 id="intro-title">Alhassan Sahad<span class="accent">.</span></h1>
+    <p class="intro-lead">I work with data from forests, fires, and the everyday.</p>
+    <p class="intro-bio">My work spans forestland monitoring, wildfire research, and machine learning on large datasets. I came to data science through geological engineering, and now build models at <strong>Weyerhaeuser</strong>. Previously, I worked with wildfire data at <strong>NASA</strong>.</p>
+    <div class="intro-links">
+      <a class="text-link" href="mailto:alhassansahad24@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="https://github.com/asahad" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
     </div>
-
   </div>
+  <figure class="intro-portrait">
+    <img src="{{ site.avatar_image | relative_url }}" alt="Alhassan Sahad" width="1368" height="1824" fetchpriority="high">
+    <figcaption>Geology → data science</figcaption>
+  </figure>
 </section>
 
+{% assign featured = site.posts | where: 'featured', true | first %}
+<section class="section container" id="projects" aria-labelledby="projects-title">
+  <header class="section-heading">
+    <div><p class="eyebrow">01 / Projects</p><h2 id="projects-title">Selected work.</h2></div>
+    <p>Projects in computer vision<br class="desktop-break"> and customer analytics.</p>
+  </header>
 
-<!-- EXPERIENCE -->
-<section id="experience" class="section">
-  <div class="container">
-
-    <p class="section-label fade-in">Experience</p>
-
-    <div class="cv-timeline">
-
-      <div class="cv-row fade-in">
-        <div class="cv-date">2024 –<br>Now</div>
-        <div class="cv-badge"><img src="/images/weyerhaeuser-logo.png" alt="Weyerhaeuser"></div>
-        <div class="cv-body">
-          <p class="cv-org">Weyerhaeuser &nbsp;·&nbsp; Data Scientist</p>
-          <p class="cv-role">Seattle, WA</p>
-          <p class="cv-desc">
-            I buiild machine models for the monitoring of 10M+ acres of forestland 
-          </p>
-        </div>
-      </div>
-
-      <div class="cv-row fade-in">
-        <div class="cv-date">2023 –<br>2024</div>
-        <div class="cv-badge"><img src="/images/nasa-logo.png" alt="NASA"></div>
-        <div class="cv-body">
-          <p class="cv-org">NASA Marshall Space Flight Center &nbsp;·&nbsp; Data Scientist</p>
-          <p class="cv-role">Huntsville, AL</p>
-          <p class="cv-desc">
-            I worked as a Data Scientist on terabyte-scale wildfire datasets to identify patterns and trends in wildfire
-            behavior.
-          </p>
-        </div>
-      </div>
-
-      <div class="cv-row fade-in">
-        <div class="cv-date">2022 –<br>2023</div>
-        <div class="cv-badge"><img src="/images/mizzou-logo.png" alt="University of Missouri"></div>
-        <div class="cv-body">
-          <p class="cv-org">Institute for Data Science and Informatics &nbsp;·&nbsp; Data Scientist</p>
-          <p class="cv-role">Columbia, MO</p>
-          <p class="cv-desc">
-            I joined the Institute of Data Science and Informatics as a Data Scientist, where I built machine learning models for
-            environmental data analysis.
-          </p>
-        </div>
-      </div>
-
-      <div class="cv-row fade-in">
-        <div class="cv-date">2024</div>
-        <div class="cv-badge"><img src="/images/mizzou-logo.png" alt="University of Missouri"></div>
-        <div class="cv-body">
-          <p class="cv-org">University of Missouri–Columbia</p>
-          <p class="cv-role">M.S. in Data Science and Analytics</p>
-          <p class="cv-role">I obtained a Masters Degree in Data Science and Analytics</p>
-        </div>
-      </div>
-
-      <div class="cv-row fade-in">
-        <div class="cv-date">2019</div>
-        <div class="cv-badge"><img src="/images/knust-logo.png" alt="KNUST"></div>
-        <div class="cv-body">
-          <p class="cv-org">Kwame Nkrumah University of Science and Technology</p>
-          <p class="cv-role">B.S. in Geological Engineering</p>
-          <p class="cv-role">I got my bachelors degree Engineering focused on Geology</p>
-        </div>
-      </div>
-
+  {% if featured %}
+  <article class="featured-project">
+    <div class="featured-copy">
+      <p class="eyebrow">Computer vision <span aria-hidden="true">/</span> {{ featured.date | date: '%Y' }}</p>
+      <h3><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a></h3>
+      <p class="project-question">{{ featured.question | escape }}</p>
+      <p class="project-summary">A photograph becomes a set of features. Those features help find shoes with similar shapes and colors in a 300-image catalog.</p>
+      <dl class="project-facts">
+        <div><dt>Method</dt><dd>{{ featured.method }}</dd></div>
+        <div><dt>What I found</dt><dd>{{ featured.takeaway }}</dd></div>
+      </dl>
+      <a class="text-link" href="{{ featured.url | relative_url }}">Read the project <span aria-hidden="true">↗</span></a>
     </div>
 
-  </div>
-</section>
-
-
-<!-- PROJECTS -->
-<section id="projects" class="section">
-  <div class="container">
-
-    <p class="section-label fade-in">Projects</p>
-    <h2 class="section-title fade-in">Featured Work</h2>
-    <p class="section-sub fade-in">
-      End-to-end data science projects with full technical write-ups.
-    </p>
-
-    <div class="projects-grid">
-      {% for post in site.posts %}{% unless post.type == 'blog' %}
-      <article class="project-card fade-in">
-
-        {% if post.image %}
-        <a href="{{ post.url }}" class="card-img-link" tabindex="-1" aria-hidden="true">
-          <div class="card-img">
-            <img src="/img{{ post.image }}" alt="{{ post.title }}" loading="lazy">
-          </div>
-        </a>
-        {% endif %}
-
-        <div class="card-body">
-          <h3 class="card-title">
-            <a href="{{ post.url }}">{{ post.title }}</a>
-          </h3>
-          <p class="card-excerpt">
-            {% if post.description %}
-              {{ post.description | strip_html | truncate: 90 }}
-            {% else %}
-              {{ post.content | strip_html | truncate: 90 }}
-            {% endif %}
-          </p>
-          <a href="{{ post.url }}" class="card-link">
-            Read More <span aria-hidden="true">→</span>
+    <fieldset class="search-demo">
+      <legend>Search by image</legend>
+      <p class="demo-instruction" id="search-help">Choose a photo to see its saved search results.</p>
+      <input class="sr-only query-radio" type="radio" name="search-example" id="query-heel" aria-describedby="search-help" checked>
+      <input class="sr-only query-radio" type="radio" name="search-example" id="query-boots" aria-describedby="search-help">
+      <div class="query-options">
+        <label class="query-option" for="query-heel">
+          <img src="{{ '/img/posts/search-engine-search1.jpg' | relative_url }}" alt="" width="200" height="294" loading="lazy">
+          <span>Red heel</span><span class="query-check" aria-hidden="true">✓</span>
+        </label>
+        <label class="query-option" for="query-boots">
+          <img src="{{ '/img/posts/search-engine-search2.jpg' | relative_url }}" alt="" width="200" height="200" loading="lazy">
+          <span>Rain boots</span><span class="query-check" aria-hidden="true">✓</span>
+        </label>
+      </div>
+      <div class="search-output">
+        <figure class="search-result result-heel">
+          <figcaption><span>Closest matches</span><span>Red heel</span></figcaption>
+          <a href="{{ '/img/posts/search-engine-search1-results.png' | relative_url }}" aria-label="View full-size red heel search results">
+            <img src="{{ '/img/posts/search-engine-search1-results.png' | relative_url }}" alt="Eight retrieved shoes, mostly red heels, with their cosine distances above each image." width="1064" height="860" loading="lazy">
           </a>
-        </div>
+        </figure>
+        <figure class="search-result result-boots">
+          <figcaption><span>Closest matches</span><span>Rain boots</span></figcaption>
+          <a href="{{ '/img/posts/search-engine-search2-results.png' | relative_url }}" aria-label="View full-size rain boots search results">
+            <img src="{{ '/img/posts/search-engine-search2-results.png' | relative_url }}" alt="Eight retrieved boots, including patterned rain boots, with their cosine distances above each image." width="1045" height="860" loading="lazy">
+          </a>
+        </figure>
+      </div>
+      <p class="demo-footnote">Two examples from the original experiment. Lower distance means a closer match.</p>
+    </fieldset>
+  </article>
+  {% endif %}
 
-      </article>
-      {% endunless %}{% endfor %}
-    </div>
-
+  <div class="project-list">
+    {% for post in site.posts %}{% unless post.type == 'blog' or post.id == featured.id %}
+    <article class="project-row">
+      <div class="project-row-copy">
+        <p class="eyebrow">{{ post.category_label | default: 'Project' }} <span aria-hidden="true">/</span> {{ post.date | date: '%Y' }}</p>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <p>{{ post.question | default: post.description | escape }}</p>
+        {% if post.method %}<p class="project-method">{{ post.method }}</p>{% endif %}
+        {% if post.takeaway %}<p class="project-takeaway"><span>Takeaway</span> {{ post.takeaway }}</p>{% endif %}
+        <a class="text-link" href="{{ post.url | relative_url }}">Read the project <span aria-hidden="true">↗</span></a>
+      </div>
+      {% if post.preview_image %}
+      <figure class="project-artifact">
+        <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.preview_image | relative_url }}" alt="" loading="lazy" width="640" height="420"></a>
+        <figcaption>{{ post.preview_caption }}</figcaption>
+      </figure>
+      {% elsif post.process %}
+      <div class="project-process" aria-label="Project workflow">
+        {% for step in post.process %}<span>{{ step | escape }}</span>{% unless forloop.last %}<span aria-hidden="true">↓</span>{% endunless %}{% endfor %}
+      </div>
+      {% elsif post.image %}
+      <figure class="project-artifact">
+        <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | prepend: '/img' | relative_url }}" alt="" loading="lazy"></a>
+      </figure>
+      {% endif %}
+    </article>
+    {% endunless %}{% endfor %}
   </div>
 </section>
 
+<section class="section container experience" id="experience" aria-labelledby="experience-title">
+  <header class="section-heading">
+    <div><p class="eyebrow">02 / Experience</p><h2 id="experience-title">The path here.</h2></div>
+    <p>From geological engineering<br class="desktop-break"> to models of the world around us.</p>
+  </header>
+  <div class="career-list">
+    <div class="career-row">
+      <p class="career-date">2024 — Present</p>
+      <div class="career-role"><h3>Weyerhaeuser</h3><p>Data Scientist <span aria-hidden="true">·</span> Seattle, WA</p></div>
+      <p class="career-description">I build machine learning models to support the monitoring of more than 10 million acres of forestland.</p>
+    </div>
+    <div class="career-row">
+      <p class="career-date">2023 — 2024</p>
+      <div class="career-role"><h3>NASA Marshall Space Flight Center</h3><p>Data Scientist <span aria-hidden="true">·</span> Huntsville, AL</p></div>
+      <p class="career-description">I analyzed terabyte-scale wildfire datasets and built TensorFlow classification models to study wildfire behavior.</p>
+    </div>
+    <div class="career-row">
+      <p class="career-date">2022 — 2023</p>
+      <div class="career-role"><h3>Institute for Data Science and Informatics</h3><p>Data Scientist <span aria-hidden="true">·</span> Columbia, MO</p></div>
+      <p class="career-description">I built machine learning models for environmental data analysis at the University of Missouri.</p>
+    </div>
+  </div>
+  <div class="education">
+    <h3 class="eyebrow">Education</h3>
+    <div class="education-item"><p>M.S. Data Science and Analytics</p><p>University of Missouri–Columbia <span aria-hidden="true">·</span> 2024</p></div>
+    <div class="education-item"><p>B.S. Geological Engineering</p><p>Kwame Nkrumah University of Science and Technology <span aria-hidden="true">·</span> 2019</p></div>
+  </div>
+</section>
 
-<!-- BLOG -->
-{% assign blog_posts = site.posts | where: "type", "blog" %}
+{% assign blog_posts = site.posts | where: 'type', 'blog' %}
 {% if blog_posts.size > 0 %}
-<section id="blog" class="section section-alt">
-  <div class="container">
-
-    <p class="section-label fade-in">Blog</p>
-    <h2 class="section-title fade-in">Latest Writing</h2>
-    <p class="section-sub fade-in">
-      In-depth articles on machine learning concepts and data science workflows.
-    </p>
-
-    <div class="projects-grid">
-      {% for post in blog_posts %}
-      <article class="project-card fade-in">
-
-        <a href="{{ post.url }}" class="card-img-link" tabindex="-1" aria-hidden="true">
-          <div class="card-img blog-cover" style="background: {{ post.cover }};">
-            <span class="blog-cover-icon">{{ post.cover_icon }}</span>
-            <span class="blog-cover-meta">{{ post.date | date: "%b %Y" }} &nbsp;·&nbsp; {{ post.content | number_of_words | divided_by: 200 | plus: 1 }} min read</span>
-          </div>
-        </a>
-
-        <div class="card-body">
-          <h3 class="card-title">
-            <a href="{{ post.url }}">{{ post.title }}</a>
-          </h3>
-          <p class="card-excerpt">
-            {% if post.description %}
-              {{ post.description | strip_html | truncate: 130 }}
-            {% else %}
-              {{ post.content | strip_html | truncate: 130 }}
-            {% endif %}
-          </p>
-          <a href="{{ post.url }}" class="card-link">
-            Read Article <span aria-hidden="true">→</span>
-          </a>
-        </div>
-
-      </article>
-      {% endfor %}
-    </div>
-
+<section class="section container writing" id="blog" aria-labelledby="writing-title">
+  <header class="section-heading">
+    <div><p class="eyebrow">03 / Writing</p><h2 id="writing-title">Notes on the work.</h2></div>
+    <p>Making sense of models<br class="desktop-break"> and the data that goes into them.</p>
+  </header>
+  <div class="writing-list">
+    {% for post in blog_posts %}
+    <article class="writing-row">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %Y' }}</time>
+      <div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div>
+      <a class="writing-arrow" href="{{ post.url | relative_url }}" aria-label="Read {{ post.title | escape }}"><span aria-hidden="true">↗</span></a>
+    </article>
+    {% endfor %}
   </div>
 </section>
 {% endif %}
-
-
-<!-- CONTACT -->
-<section id="contact" class="section">
-  <div class="container">
-
-    <div class="contact-box">
-      <p class="section-label fade-in">Contact</p>
-      <h2 class="section-title fade-in">Let's Work Together</h2>
-      <p class="contact-desc fade-in">
-        I'm actively looking for <strong>Data Scientist</strong> and
-        <strong>ML Engineer</strong> roles. U.S. Permanent Resident —
-        no sponsorship needed.
-      </p>
-      <div class="contact-links fade-in">
-        <a href="mailto:alhassansahad24@gmail.com" class="btn btn-primary">
-          Get in Touch
-        </a>
-        <a href="https://github.com/asahad" class="btn btn-outline" target="_blank" rel="noopener">
-          GitHub ↗
-        </a>
-      </div>
-    </div>
-
-  </div>
-</section>

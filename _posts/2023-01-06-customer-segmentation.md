@@ -1,8 +1,14 @@
 ---
 layout: post
-title: Learning Behavioral Customer Segments from Grocery Purchase Data
+title: "Finding patterns in grocery baskets"
 image: "/posts/clustering-title-img.png"
-description: "I built a data-driven customer segmentation system that analyzes grocery purchase behavior to identify distinct consumer groups, enabling personalized marketing and product recommendations."
+description: "Grouping grocery customers by purchase behavior using feature engineering, normalization, and K-Means clustering."
+category_label: "Customer analytics"
+question: "What shopping patterns emerge when customers are grouped by purchase behavior?"
+method: "Behavioral features · normalization · K-Means"
+takeaway: "Clusters are a starting point. Interpreting their purchase patterns is what makes the groups useful."
+preview_image: "/img/posts/kmeans-optimal-k-value-plot.png"
+preview_caption: "Comparing the number of clusters"
 ---
 
 In this project, I built a data-driven customer segmentation system that analyzes grocery purchase behavior to identify distinct consumer groups. The goal of the system is to uncover patterns in purchasing habits and enable businesses to personalize marketing strategies, product recommendations, and promotional campaigns.
@@ -101,6 +107,10 @@ The workflow consists of the following steps:
 4. Assign each customer to a cluster based on their purchasing behavior.
 
 The clustering algorithm groups customers such that individuals within a cluster have similar purchasing patterns, while clusters themselves remain distinct from one another.
+
+![Within-cluster sum of squares for different numbers of clusters](/img/posts/kmeans-optimal-k-value-plot.png)
+
+The elbow plot helps compare the improvement in cluster fit as more clusters are added. I use this alongside interpretation of the resulting customer groups.
 
 ---
 
