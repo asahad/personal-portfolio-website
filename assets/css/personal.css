@@ -3,7 +3,7 @@
   --paper:#fcfbfa;
   --ink:#272c31;
   --muted:#626a72;
-  --link:#254e85;
+  --link:#28613e;
   --rule:#dededc;
   --measure:43.75rem;
   --serif:Georgia, "Times New Roman", serif;
@@ -14,7 +14,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:1.075rem/1.68 var(--serif);min-height:100vh;display:flex;flex-direction:column}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
-a:hover{color:#15365c}
+a:hover{color:#19462b}
 a:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offset:4px}
 p{margin:0 0 1rem}
 h1,h2,h3,h4{font-weight:normal;line-height:1.32;margin:1.5rem 0 .65rem;color:var(--ink)}
