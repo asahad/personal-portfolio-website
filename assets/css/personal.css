@@ -95,3 +95,8 @@ strong{font-weight:600}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Replace the original plot heading with a responsive HTML title without altering its data. */
+.map-with-title{position:relative;width:100%}
+.map-with-title img{width:100%;display:block;margin:0}
+.map-title{position:absolute;inset:0 0 auto 0;height:3.7%;background:#fff;color:#222;display:flex;align-items:center;justify-content:center;padding-left:10%;font-family:var(--sans);font-size:clamp(.65rem,1.4vw,.94rem);line-height:1.05}

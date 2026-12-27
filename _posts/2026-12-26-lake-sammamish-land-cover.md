@@ -29,7 +29,7 @@ WorldCover is itself a satellite-derived land-cover product, so this result meas
 
 After applying the model across the full study area, I converted the classified raster into polygons with Rasterio and GeoPandas. The resulting shapefile contained 7,090 polygons, covering approximately 5,897.77 hectares. The total polygon area matched the classified raster area to two decimal places.
 
-<figure><img src="/img/posts/lake-sammamish-polygons.png" alt="Vectorized land-cover polygons around Lake Sammamish, colored by predicted class." loading="lazy"><figcaption>Land-cover polygons with class labels and area attributes.</figcaption></figure>
+<figure><div class="map-with-title"><img src="/img/posts/lake-sammamish-polygons.png" alt="Vectorized land-cover polygons around Lake Sammamish, colored by predicted class." loading="lazy"><div class="map-title">Vectorized land cover: Lake Sammamish, WA</div></div><figcaption>Land-cover polygons with class labels and area attributes.</figcaption></figure>
 
 I also made an interactive Folium map with the original satellite image as the background, using separate toggleable layers for each predicted class. The notebook exports the prediction and reference rasters as GeoTIFFs, the trained model, and the vector results as a shapefile.
 

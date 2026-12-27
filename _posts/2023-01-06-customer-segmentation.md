@@ -131,7 +131,7 @@ These behavioral segments reveal meaningful differences in how customers interac
 Customer segmentation insights can support several important business use cases.
 
 **Personalized Marketing**
-Retailers can design targeted marketing campaigns tailored to the preferences of each segment — for example, promoting healthy food bundles to health-conscious shoppers or advertising meal kits to convenience-oriented shoppers.
+Retailers can design targeted marketing campaigns tailored to the preferences of each segment. For example, promoting healthy food bundles to health-conscious shoppers or advertising meal kits to convenience-oriented shoppers.
 
 **Product Recommendations**
 Segmentation can improve recommendation systems by suggesting products that are popular within a customer's behavioral group.
