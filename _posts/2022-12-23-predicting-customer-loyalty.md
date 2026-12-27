@@ -1,4 +1,5 @@
 ---
+portfolio_hidden: true
 layout: post
 title: Predicting Customer Loyalty Using Machine Learning
 image: "/posts/regression-title-img.png"
