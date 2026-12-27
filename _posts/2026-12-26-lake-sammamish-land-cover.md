@@ -31,7 +31,17 @@ After applying the model across the full study area, I converted the classified 
 
 <figure><div class="map-with-title"><img src="/img/posts/lake-sammamish-polygons.png" alt="Vectorized land-cover polygons around Lake Sammamish, colored by predicted class." loading="lazy"><div class="map-title">Vectorized land cover: Lake Sammamish, WA</div></div><figcaption>Land-cover polygons with class labels and area attributes.</figcaption></figure>
 
-I also made an interactive Folium map with the original satellite image as the background, using separate toggleable layers for each predicted class. The notebook exports the prediction and reference rasters as GeoTIFFs, the trained model, and the vector results as a shapefile.
+## Interactive map
+
+Explore the predicted land cover interactively. The original Sentinel-2 image is the background, and each class has its own map layer. Toggle classes using the checkboxes, zoom in with the map controls, and click a polygon to see its class and area.
+
+<iframe src="/assets/maps/lake-sammamish-interactive.html" title="Interactive Lake Sammamish land-cover predictions over satellite imagery" loading="lazy" sandbox="allow-scripts" style="display:block;width:100%;height:clamp(390px,65vw,540px);border:1px solid #dededc;border-radius:4px;" allowfullscreen></iframe>
+
+<p style="margin-top:.7rem"><a href="/assets/maps/lake-sammamish-interactive.html" target="_blank" rel="noopener">Open the interactive map in a separate tab</a>.</p>
+
+The interactive map uses a reproduced run of the same notebook (91.38% agreement with WorldCover on 100,672 held-out pixels; 7,136 polygons). The small numerical difference from the original run above reflects the separate reproduction.
+
+The notebook exports the prediction and reference rasters as GeoTIFFs, the trained model, and the vector results as a shapefile.
 
 ## Tools
 Python, Rasterio, NumPy, scikit-learn, GeoPandas, Matplotlib, and Folium.
