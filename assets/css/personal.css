@@ -34,7 +34,7 @@ strong{font-weight:600}
 .main-content{flex:1;padding-block:3.4rem 3.8rem}
 .about-page{display:flow-root}
 .about-page .portrait{float:right;width:16rem;aspect-ratio:1;position:relative;overflow:hidden;border-radius:50%;margin:0 0 1.5rem 2.1rem}
-.about-page .portrait img{position:absolute;left:-52%;top:-52%;width:190%;max-width:none;height:auto}
+.about-page .portrait img{position:absolute;left:-28%;top:-44%;width:145%;max-width:none;height:auto}
 .about-page p{margin-bottom:1.05rem}
 .about-page p:last-child{margin-bottom:0}
 .site-footer{border-top:1px solid var(--rule);color:var(--muted);font-size:.89rem;padding-block:1.8rem 2.3rem}
