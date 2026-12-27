@@ -1,0 +1,22 @@
+---
+layout: home
+title: Projects
+permalink: /projects/
+---
+<section class="reading-page">
+  <h1>Projects</h1>
+  <p class="page-intro">A selection of machine learning and data science projects, with technical write-ups on the methods and results.</p>
+  <div class="work-list">
+    {% for post in site.posts %}{% unless post.type == 'blog' %}
+    <article class="work-entry">
+      {% if post.image %}<a class="work-thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | prepend: '/img' | relative_url }}" alt="" loading="lazy"></a>{% endif %}
+      <div>
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+        <p class="entry-date">{{ post.date | date: "%Y" }}</p>
+        <p>{{ post.description | default: post.content | strip_html | truncate: 250 | escape }}</p>
+        <a class="read-link" href="{{ post.url | relative_url }}">Read project →</a>
+      </div>
+    </article>
+    {% endunless %}{% endfor %}
+  </div>
+</section>

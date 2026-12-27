@@ -1,0 +1,19 @@
+---
+layout: home
+title: Blog
+permalink: /blog/
+---
+<section class="reading-page">
+  <h1>Blog</h1>
+  <p class="page-intro">Notes and practical guides on machine learning, data preparation, and geospatial analytics.</p>
+  {% assign blog_posts = site.posts | where: "type", "blog" %}
+  <div class="writing-list">
+    {% for post in blog_posts %}
+    <article class="writing-entry">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      <p>{{ post.description | default: post.content | strip_html | truncate: 250 | escape }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
