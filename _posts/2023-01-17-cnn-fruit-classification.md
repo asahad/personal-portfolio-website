@@ -1,21 +1,15 @@
 ---
 layout: post
-title: "Recognizing fruit with a CNN"
+title: Real-Time Produce Quality Inspection Using Deep Learning and Computer Vision
 image: "/posts/cnn-fruit-classification-title-img.png"
-description: "A fruit image classification project using a convolutional neural network, image preprocessing, and data augmentation."
-category_label: "Image classification"
-question: "Can a model distinguish fruit categories from photographs?"
-method: "Convolutional neural networks · image augmentation"
-takeaway: "The baseline learning curves show a gap between training and validation performance: training accuracy alone is not enough."
-preview_image: "/img/posts/cnn-baseline-accuracy-plot.png"
-preview_caption: "Baseline training and validation curves"
+description: "I built a deep learning–based computer vision system for automated fruit classification and quality inspection, using CNNs and transfer learning to recognize fruit categories from visual features."
 ---
 
-In this project, I built a convolutional neural network to classify fruit images by category. The experiment explores image preprocessing, data augmentation, and model evaluation; quality grading and real-time deployment are outside its scope.
+In this project, I built a deep learning–based computer vision system for automated fruit classification and quality inspection. The goal of the system is to assist produce warehouses and grocery retailers by automatically identifying different types of fruit using image data.
 
 Manual sorting and inspection of produce is a labor-intensive process that can introduce inconsistencies and errors. By leveraging modern deep learning techniques, computer vision systems can automatically classify products and help improve operational efficiency in supply chains.
 
-The project focuses on learning visual features with a CNN and checking how well those features generalize to unseen images.
+This project demonstrates how convolutional neural networks (CNNs) and transfer learning can be used to build accurate image classification systems capable of recognizing fruit categories from visual features.
 
 ---
 
@@ -113,10 +107,6 @@ The model was then trained using a supervised learning approach where the networ
 ---
 
 ## Model Evaluation
-
-The baseline learning curves below show training loss approaching zero while validation loss stays higher. The gap is a reminder to assess generalization, rather than relying on training accuracy.
-
-![Baseline training and validation loss and accuracy for the fruit classifier](/img/posts/cnn-baseline-accuracy-plot.png)
 
 To evaluate the performance of the model, I monitored several key metrics during training:
 

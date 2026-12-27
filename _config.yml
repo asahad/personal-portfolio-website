@@ -9,7 +9,7 @@ plugins:
 #-------------------------------
 # General Site Settings
 title: Alhassan Sahad
-description: "Alhassan Sahad is a data scientist in Seattle working on forestland monitoring, wildfire research, computer vision, and customer analytics."
+description: "Data Scientist based in Seattle. I build end-to-end machine learning systems — from deep learning and computer vision to causal inference and customer analytics — turning raw data into clear, actionable business decisions."
 baseurl: "" # keep empty for a custom domain at the root
 url: "https://alhassansahad.com" # your custom domain
 author: Alhassan Sahad
