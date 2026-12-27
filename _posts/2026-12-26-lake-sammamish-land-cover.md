@@ -1,11 +1,11 @@
 ---
 layout: post
-title: Mapping Land Cover Around Lake Sammamish with Satellite Imagery
+title: Predicting Land Cover from Satellite Imagery Using Machine Learning
 image: "/posts/lake-sammamish-prediction.png"
-description: "A small land-cover mapping project using Sentinel-2, ESA WorldCover, and a random forest, with geographic validation and an interactive polygon map."
+description: "A random forest model that predicts land-cover classes from Sentinel-2 imagery around Lake Sammamish, Washington, evaluated on a geographically separate test region."
 ---
 
-I wanted to put together a small, reproducible example of geospatial machine learning using satellite imagery near Lake Sammamish in Washington. The goal was to identify four land-cover classes: trees, other vegetation, built-up land, and water. I used public data and a random forest as a starting point.
+In this project, I trained a machine learning model to predict land cover from Sentinel-2 satellite imagery near Lake Sammamish, Washington. This is a supervised semantic segmentation task: the model predicts a class for each pixel (trees, other vegetation, built-up land, or water) using spectral features. I used a random forest as a baseline and evaluated whether it could generalize to an area it had not seen during training.
 
 ## Data and preparation
 
