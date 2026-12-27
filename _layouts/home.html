@@ -23,9 +23,10 @@
     <div class="shell header-inner">
       <a class="site-name" href="{{ '/' | relative_url }}">Alhassan Sahad</a>
       <nav aria-label="Main navigation">
-        <a href="{{ '/experience/' | relative_url }}"{% if page.url == '/experience/' %} aria-current="page"{% endif %}>Experience</a>
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
         <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>Projects</a>
         <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a>
+        <a href="{{ '/bookshelf/' | relative_url }}"{% if page.url == '/bookshelf/' %} aria-current="page"{% endif %}>Bookshelf</a>
         <a href="{{ site.resume_url | relative_url }}" target="_blank" rel="noopener">Résumé</a>
       </nav>
     </div>
