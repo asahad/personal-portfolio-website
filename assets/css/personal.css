@@ -45,7 +45,7 @@ strong{font-weight:600}
 .work-entry{display:grid;grid-template-columns:11.75rem minmax(0,1fr);gap:1.35rem;padding-block:1.4rem;border-top:1px solid var(--rule)}
 .work-entry:not(:has(.work-thumb)){grid-template-columns:1fr}
 .work-thumb{display:block;align-self:start;width:100%;aspect-ratio:4/3;overflow:hidden;border:1px solid var(--rule);border-radius:3px;background:#f5f4f1}
-.work-thumb img,.work-thumb svg{display:block;width:100%;height:100%;object-fit:cover}
+.work-thumb > img,.work-thumb > svg{display:block;width:100%;height:100%;object-fit:cover}
 .work-thumb .thumbnail-board{object-position:center}
 .work-entry h2,.writing-entry h2{margin:0 0 .25rem;font-size:1.25rem}
 .work-entry p,.writing-entry p{margin:0 0 .55rem}
