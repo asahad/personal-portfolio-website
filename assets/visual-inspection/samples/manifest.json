@@ -1,0 +1,146 @@
+[
+  {
+    "category": "pcb1",
+    "kind": "normal",
+    "image": "samples/pcb1-normal.png",
+    "mask": "samples/pcb1-normal-mask.png",
+    "label": 0,
+    "offline_score": 0.4084528684616089,
+    "source": "pcb1/Data/Images/Normal/0107.JPG"
+  },
+  {
+    "category": "pcb1",
+    "kind": "defect",
+    "image": "samples/pcb1-defect.png",
+    "mask": "samples/pcb1-defect-mask.png",
+    "label": 1,
+    "offline_score": 0.5247810482978821,
+    "source": "pcb1/Data/Images/Anomaly/000.JPG"
+  },
+  {
+    "category": "pcb1",
+    "kind": "false-alarm",
+    "image": "samples/pcb1-false-alarm.png",
+    "mask": "samples/pcb1-false-alarm-mask.png",
+    "label": 0,
+    "offline_score": 0.5305262804031372,
+    "source": "pcb1/Data/Images/Normal/0631.JPG"
+  },
+  {
+    "category": "pcb1",
+    "kind": "missed-defect",
+    "image": "samples/pcb1-missed-defect.png",
+    "mask": "samples/pcb1-missed-defect-mask.png",
+    "label": 1,
+    "offline_score": 0.4865637421607971,
+    "source": "pcb1/Data/Images/Anomaly/001.JPG"
+  },
+  {
+    "category": "pcb2",
+    "kind": "normal",
+    "image": "samples/pcb2-normal.png",
+    "mask": "samples/pcb2-normal-mask.png",
+    "label": 0,
+    "offline_score": 0.4007985591888428,
+    "source": "pcb2/Data/Images/Normal/0107.JPG"
+  },
+  {
+    "category": "pcb2",
+    "kind": "defect",
+    "image": "samples/pcb2-defect.png",
+    "mask": "samples/pcb2-defect-mask.png",
+    "label": 1,
+    "offline_score": 0.3890400826931,
+    "source": "pcb2/Data/Images/Anomaly/000.JPG"
+  },
+  {
+    "category": "pcb2",
+    "kind": "false-alarm",
+    "image": "samples/pcb2-false-alarm.png",
+    "mask": "samples/pcb2-false-alarm-mask.png",
+    "label": 0,
+    "offline_score": 0.44224056601524353,
+    "source": "pcb2/Data/Images/Normal/0690.JPG"
+  },
+  {
+    "category": "pcb2",
+    "kind": "missed-defect",
+    "image": "samples/pcb2-missed-defect.png",
+    "mask": "samples/pcb2-missed-defect-mask.png",
+    "label": 1,
+    "offline_score": 0.3890400826931,
+    "source": "pcb2/Data/Images/Anomaly/000.JPG"
+  },
+  {
+    "category": "pcb3",
+    "kind": "normal",
+    "image": "samples/pcb3-normal.png",
+    "mask": "samples/pcb3-normal-mask.png",
+    "label": 0,
+    "offline_score": 0.39676499366760254,
+    "source": "pcb3/Data/Images/Normal/0107.JPG"
+  },
+  {
+    "category": "pcb3",
+    "kind": "defect",
+    "image": "samples/pcb3-defect.png",
+    "mask": "samples/pcb3-defect-mask.png",
+    "label": 1,
+    "offline_score": 0.530587911605835,
+    "source": "pcb3/Data/Images/Anomaly/000.JPG"
+  },
+  {
+    "category": "pcb3",
+    "kind": "false-alarm",
+    "image": "samples/pcb3-false-alarm.png",
+    "mask": "samples/pcb3-false-alarm-mask.png",
+    "label": 0,
+    "offline_score": 0.47684162855148315,
+    "source": "pcb3/Data/Images/Normal/0237.JPG"
+  },
+  {
+    "category": "pcb3",
+    "kind": "missed-defect",
+    "image": "samples/pcb3-missed-defect.png",
+    "mask": "samples/pcb3-missed-defect-mask.png",
+    "label": 1,
+    "offline_score": 0.41231733560562134,
+    "source": "pcb3/Data/Images/Anomaly/002.JPG"
+  },
+  {
+    "category": "pcb4",
+    "kind": "normal",
+    "image": "samples/pcb4-normal.png",
+    "mask": "samples/pcb4-normal-mask.png",
+    "label": 0,
+    "offline_score": 0.3756090998649597,
+    "source": "pcb4/Data/Images/Normal/0107.JPG"
+  },
+  {
+    "category": "pcb4",
+    "kind": "defect",
+    "image": "samples/pcb4-defect.png",
+    "mask": "samples/pcb4-defect-mask.png",
+    "label": 1,
+    "offline_score": 0.5045088529586792,
+    "source": "pcb4/Data/Images/Anomaly/000.JPG"
+  },
+  {
+    "category": "pcb4",
+    "kind": "false-alarm",
+    "image": "samples/pcb4-false-alarm.png",
+    "mask": "samples/pcb4-false-alarm-mask.png",
+    "label": 0,
+    "offline_score": 0.4429008364677429,
+    "source": "pcb4/Data/Images/Normal/0990.JPG"
+  },
+  {
+    "category": "pcb4",
+    "kind": "missed-defect",
+    "image": "samples/pcb4-missed-defect.png",
+    "mask": "samples/pcb4-missed-defect-mask.png",
+    "label": 1,
+    "offline_score": 0.42216435074806213,
+    "source": "pcb4/Data/Images/Anomaly/003.JPG"
+  }
+]

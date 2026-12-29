@@ -1,0 +1,257 @@
+{
+  "dataset": "VisA official one-class split, PCB subsets",
+  "seed": 42,
+  "bank_size": 2048,
+  "encoder": "ImageNet ResNet18 (frozen stages 2/3), 32-D fixed orthogonal projection",
+  "hardware": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "torch": "2.16.0+cpu",
+  "threads": 4,
+  "threshold_policy": "95th percentile of independent normal calibration scores; strict greater-than",
+  "category_results": {
+    "pcb1": {
+      "fit_normal": 724,
+      "cal_normal": 180,
+      "test_normal": 100,
+      "test_defects": 100,
+      "global_baseline": {
+        "auroc": 0.8364999999999999,
+        "ap": 0.8033360101844613,
+        "threshold": 0.07373892515897751,
+        "tn": 93,
+        "fp": 7,
+        "fn": 73,
+        "tp": 27,
+        "recall": 0.27,
+        "false_alarm_rate": 0.07,
+        "precision": 0.7941176470588235
+      },
+      "patch_256": {
+        "auroc": 0.8622,
+        "ap": 0.841504203192448,
+        "threshold": 0.6500238180160522,
+        "tn": 93,
+        "fp": 7,
+        "fn": 63,
+        "tp": 37,
+        "recall": 0.37,
+        "false_alarm_rate": 0.07,
+        "precision": 0.8409090909090909
+      },
+      "patch_2048": {
+        "auroc": 0.8712,
+        "ap": 0.8534693013404244,
+        "threshold": 0.5226587057113647,
+        "tn": 96,
+        "fp": 4,
+        "fn": 67,
+        "tp": 33,
+        "recall": 0.33,
+        "false_alarm_rate": 0.04,
+        "precision": 0.8918918918918919
+      },
+      "pixel_localization_28x28": {
+        "auroc": 0.9338549881090298,
+        "ap": 0.30954422899686784,
+        "threshold": 0.4413726329803467,
+        "tn": 152674,
+        "fp": 2536,
+        "fn": 848,
+        "tp": 742,
+        "recall": 0.4666666666666667,
+        "false_alarm_rate": 0.016339153405064106,
+        "precision": 0.2263575350823673
+      },
+      "latency_ms": {
+        "p50": 440.23230000004787,
+        "p95": 829.841097449969,
+        "n": 20,
+        "excludes_decode": true
+      },
+      "elapsed_seconds": 146.3
+    },
+    "pcb2": {
+      "fit_normal": 721,
+      "cal_normal": 180,
+      "test_normal": 100,
+      "test_defects": 100,
+      "global_baseline": {
+        "auroc": 0.8036,
+        "ap": 0.8118441303145429,
+        "threshold": 0.06769867986440659,
+        "tn": 98,
+        "fp": 2,
+        "fn": 74,
+        "tp": 26,
+        "recall": 0.26,
+        "false_alarm_rate": 0.02,
+        "precision": 0.9285714285714286
+      },
+      "patch_256": {
+        "auroc": 0.7179,
+        "ap": 0.7280249443649667,
+        "threshold": 0.5567094087600708,
+        "tn": 95,
+        "fp": 5,
+        "fn": 74,
+        "tp": 26,
+        "recall": 0.26,
+        "false_alarm_rate": 0.05,
+        "precision": 0.8387096774193549
+      },
+      "patch_2048": {
+        "auroc": 0.7484000000000001,
+        "ap": 0.7480836136827028,
+        "threshold": 0.43785804510116577,
+        "tn": 88,
+        "fp": 12,
+        "fn": 68,
+        "tp": 32,
+        "recall": 0.32,
+        "false_alarm_rate": 0.12,
+        "precision": 0.7272727272727273
+      },
+      "pixel_localization_28x28": {
+        "auroc": 0.8577337859839448,
+        "ap": 0.10845192603496624,
+        "threshold": 0.3970312774181366,
+        "tn": 153372,
+        "fp": 2206,
+        "fn": 877,
+        "tp": 345,
+        "recall": 0.2823240589198036,
+        "false_alarm_rate": 0.014179382689069148,
+        "precision": 0.13524108192865542
+      },
+      "latency_ms": {
+        "p50": 200.84470300002977,
+        "p95": 444.8255716000176,
+        "n": 20,
+        "excludes_decode": true
+      },
+      "elapsed_seconds": 170.5
+    },
+    "pcb3": {
+      "fit_normal": 724,
+      "cal_normal": 181,
+      "test_normal": 101,
+      "test_defects": 100,
+      "global_baseline": {
+        "auroc": 0.6802970297029703,
+        "ap": 0.7106646283344307,
+        "threshold": 0.07252608239650726,
+        "tn": 99,
+        "fp": 2,
+        "fn": 77,
+        "tp": 23,
+        "recall": 0.23,
+        "false_alarm_rate": 0.019801980198019802,
+        "precision": 0.92
+      },
+      "patch_256": {
+        "auroc": 0.722079207920792,
+        "ap": 0.7666809653828807,
+        "threshold": 0.5554332733154297,
+        "tn": 94,
+        "fp": 7,
+        "fn": 60,
+        "tp": 40,
+        "recall": 0.4,
+        "false_alarm_rate": 0.06930693069306931,
+        "precision": 0.851063829787234
+      },
+      "patch_2048": {
+        "auroc": 0.7883168316831682,
+        "ap": 0.812117958884911,
+        "threshold": 0.4514058232307434,
+        "tn": 97,
+        "fp": 4,
+        "fn": 67,
+        "tp": 33,
+        "recall": 0.33,
+        "false_alarm_rate": 0.039603960396039604,
+        "precision": 0.8918918918918919
+      },
+      "pixel_localization_28x28": {
+        "auroc": 0.9185559541413522,
+        "ap": 0.1432874612985738,
+        "threshold": 0.3914359211921692,
+        "tn": 153349,
+        "fp": 3028,
+        "fn": 679,
+        "tp": 528,
+        "recall": 0.4374482187241094,
+        "false_alarm_rate": 0.01936346137859148,
+        "precision": 0.1484814398200225
+      },
+      "latency_ms": {
+        "p50": 224.49428000004445,
+        "p95": 382.38224100002753,
+        "n": 20,
+        "excludes_decode": true
+      },
+      "elapsed_seconds": 128.4
+    },
+    "pcb4": {
+      "fit_normal": 724,
+      "cal_normal": 180,
+      "test_normal": 101,
+      "test_defects": 100,
+      "global_baseline": {
+        "auroc": 0.5907920792079208,
+        "ap": 0.5824850656505013,
+        "threshold": 0.0767635628581047,
+        "tn": 96,
+        "fp": 5,
+        "fn": 95,
+        "tp": 5,
+        "recall": 0.05,
+        "false_alarm_rate": 0.04950495049504951,
+        "precision": 0.5
+      },
+      "patch_256": {
+        "auroc": 0.9100990099009901,
+        "ap": 0.9112762007197377,
+        "threshold": 0.5477964282035828,
+        "tn": 99,
+        "fp": 2,
+        "fn": 52,
+        "tp": 48,
+        "recall": 0.48,
+        "false_alarm_rate": 0.019801980198019802,
+        "precision": 0.96
+      },
+      "patch_2048": {
+        "auroc": 0.9641584158415841,
+        "ap": 0.9656823414070785,
+        "threshold": 0.4383791983127594,
+        "tn": 98,
+        "fp": 3,
+        "fn": 31,
+        "tp": 69,
+        "recall": 0.69,
+        "false_alarm_rate": 0.0297029702970297,
+        "precision": 0.9583333333333334
+      },
+      "pixel_localization_28x28": {
+        "auroc": 0.9164273370073911,
+        "ap": 0.2869199698615538,
+        "threshold": 0.3895170986652374,
+        "tn": 152313,
+        "fp": 2806,
+        "fn": 1412,
+        "tp": 1053,
+        "recall": 0.42718052738336715,
+        "false_alarm_rate": 0.018089337863188906,
+        "precision": 0.27286861881316404
+      },
+      "latency_ms": {
+        "p50": 220.66500900007213,
+        "p95": 462.3863594499428,
+        "n": 20,
+        "excludes_decode": true
+      },
+      "elapsed_seconds": 138.5
+    }
+  },
+  "onnx_parity_max_abs_error": 3.5762786865234375e-07
+}
