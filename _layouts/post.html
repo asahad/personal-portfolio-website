@@ -4,7 +4,9 @@ layout: home
 <article class="article-page">
   {% if page.type == 'blog' %}<a class="back-link" href="{{ '/blog/' | relative_url }}">← Blog</a>{% else %}<a class="back-link" href="{{ '/projects/' | relative_url }}">← Projects</a>{% endif %}
   <h1>{{ page.title | escape }}</h1>
+  {% if page.type == 'blog' %}
   <p class="entry-date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time> · {{ page.content | number_of_words | divided_by: 200 | plus: 1 }} min read</p>
+  {% endif %}
   {% if page.image %}<img class="article-hero" src="{{ page.image | prepend: '/img' | relative_url }}" alt="" loading="eager">{% endif %}
   <div class="post-body">{{ content }}</div>
 </article>
