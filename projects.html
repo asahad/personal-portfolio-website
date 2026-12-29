@@ -9,7 +9,7 @@ permalink: /projects/
   <div class="work-list">
     {% for post in site.posts %}{% unless post.type == 'blog' or post.portfolio_hidden %}
     <article class="work-entry">
-      {% if post.image %}<a class="work-thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | prepend: '/img' | relative_url }}" alt="" loading="lazy"></a>{% endif %}
+      {% if post.image %}<a class="work-thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">{% include project-thumbnail.html image=post.image %}</a>{% endif %}
       <div>
         <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
         <p class="entry-date">{{ post.date | date: "%Y" }}</p>
