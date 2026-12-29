@@ -1,0 +1,116 @@
+{
+  "study_bbox": [
+    -122.6,
+    48.72,
+    -122.23,
+    49.0
+  ],
+  "model_source": "nasa_gain.tif",
+  "population_2020": 159898,
+  "blocks": 2235,
+  "acute_hospital_destinations": 7,
+  "road_segments": 382209,
+  "exposed_nonbridge_segments": 62,
+  "exposed_bridge_segments": 3,
+  "baseline": {
+    "within_15": 116057,
+    "within_30": 155433,
+    "within_60": 157667,
+    "new_unreachable": 0,
+    "delay_5min": 0,
+    "unresolved": 2231,
+    "mean_delay_min_connected": 0.0
+  },
+  "scenario_nonbridge": {
+    "within_15": 115673,
+    "within_30": 155321,
+    "within_60": 157603,
+    "new_unreachable": 64,
+    "delay_5min": 307,
+    "unresolved": 2295,
+    "mean_delay_min_connected": 0.18407297810166812
+  },
+  "scenario_all": {
+    "within_15": 115664,
+    "within_30": 155321,
+    "within_60": 157603,
+    "new_unreachable": 64,
+    "delay_5min": 340,
+    "unresolved": 2295,
+    "mean_delay_min_connected": 0.1859707852418561
+  },
+  "restoration_options": [
+    {
+      "osm_way_id": 121297322,
+      "restored_residents": 36,
+      "resident_minutes_saved": 0.0,
+      "exposed_km": 0.21730751723604308
+    },
+    {
+      "osm_way_id": 777632398,
+      "restored_residents": 20,
+      "resident_minutes_saved": 0.0,
+      "exposed_km": 0.6919202030863946
+    },
+    {
+      "osm_way_id": 5258878,
+      "restored_residents": 0,
+      "resident_minutes_saved": 430.746127113547,
+      "exposed_km": 0.1526912070462485
+    },
+    {
+      "osm_way_id": 5264108,
+      "restored_residents": 0,
+      "resident_minutes_saved": 129.82680799885634,
+      "exposed_km": 0.19393220694419974
+    },
+    {
+      "osm_way_id": 5255928,
+      "restored_residents": 0,
+      "resident_minutes_saved": 46.26921516458971,
+      "exposed_km": 0.766527599914464
+    },
+    {
+      "osm_way_id": 673683160,
+      "restored_residents": 0,
+      "resident_minutes_saved": 7.534007171549934,
+      "exposed_km": 0.5296475867933057
+    },
+    {
+      "osm_way_id": 5265384,
+      "restored_residents": 0,
+      "resident_minutes_saved": 0.0,
+      "exposed_km": 0.7193147426130254
+    },
+    {
+      "osm_way_id": 881959485,
+      "restored_residents": 0,
+      "resident_minutes_saved": 0.0,
+      "exposed_km": 0.3634255623252312
+    },
+    {
+      "osm_way_id": 5264339,
+      "restored_residents": 0,
+      "resident_minutes_saved": 0.0,
+      "exposed_km": 0.30003074626943066
+    },
+    {
+      "osm_way_id": 1333571504,
+      "restored_residents": 0,
+      "resident_minutes_saved": 0.0,
+      "exposed_km": 0.2479755235707945
+    },
+    {
+      "osm_way_id": 492023744,
+      "restored_residents": 0,
+      "resident_minutes_saved": 0.0,
+      "exposed_km": 0.24540451345704145
+    },
+    {
+      "osm_way_id": 961409385,
+      "restored_residents": 0,
+      "resident_minutes_saved": 0.0,
+      "exposed_km": 0.17689847533637665
+    }
+  ]
+}

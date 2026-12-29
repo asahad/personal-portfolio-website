@@ -1,4 +1,6 @@
 {% case include.image %}
+{% when "/posts/flood-resilience-comparison.svg" %}
+  <img src="{{ '/img/posts/flood-resilience-thumbnail.svg' | relative_url }}" alt="" loading="lazy">
 {% when "/posts/visual-defect-input.png" %}
   <img src="{{ '/assets/visual-inspection/samples/pcb3-defect.png' | relative_url }}" alt="" loading="lazy" class="thumbnail-board">
 {% when "/posts/lake-sammamish-prediction.png" %}

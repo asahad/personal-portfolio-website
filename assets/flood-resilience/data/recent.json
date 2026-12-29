@@ -1,0 +1,22 @@
+{
+  "processed_utc": "2026-12-29T06:31:04.682622+00:00",
+  "pre_id": "S1C_IW_GRDH_1SDV_20261212T020139_20261212T020204_010735_0157BF_rtc",
+  "post_id": "S1C_IW_GRDH_1SDV_20261224T020138_20261224T020203_010910_015DA7_rtc",
+  "pre_time": "2026-12-12T02:01:51.537057Z",
+  "post_time": "2026-12-24T02:01:51.252441Z",
+  "relative_orbit": 137,
+  "valid_fraction": 1.0,
+  "gain_km2": 0.2248,
+  "bounds": [
+    [
+      48.71800731924612,
+      -122.60232028963853
+    ],
+    [
+      49.00195361476063,
+      -122.2255668594788
+    ]
+  ],
+  "image": "recent_2026-12-24.png",
+  "label": "Experimental recent water gain (not confirmed flood extent)"
+}

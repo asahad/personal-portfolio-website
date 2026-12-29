@@ -1,0 +1,10 @@
+{
+  "model_threshold": 0.8499999999999999,
+  "valid_10m_cells": 8586765,
+  "model_gain_10m_cells": 297481,
+  "model_gain_km2": 29.7481,
+  "nasa_positive_cells_comparable": 7168,
+  "nasa_positive_cells_intersected": 2863,
+  "positive_map_overlap_fraction": 0.3994140625,
+  "note": "NASA rendered map transparent background is not verified negative. Overlap fraction only, not precision or IoU; different resolution and source algorithm."
+}
