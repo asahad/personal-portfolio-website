@@ -1,21 +1,33 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Visual inspection lab | Alhassan Sahad</title>
-<link rel="stylesheet" href="styles.css">
-<script defer src="vendor/ort.wasm.min.js"></script><script defer src="app.js"></script></head>
-<body><main>
-<header><div class="eyebrow">COMPUTER VISION / INDUSTRIAL INSPECTION</div><h1>Visual inspection lab</h1><p>Find defects a model has never seen before. A frozen vision encoder learns a reference bank from normal circuit boards; unusual image patches are highlighted for review.</p><div class="tagrow"><span>Real VisA data</span><span>One-class learning</span><span>Runs in your browser</span></div></header>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Visual Defect Detection | Alhassan Sahad</title>
+<link rel="stylesheet" href="styles.css?v=research1">
+<script defer src="vendor/ort.wasm.min.js"></script><script defer src="app.js?v=research1"></script></head>
+<body>
+<header class="site-header">
+  <div class="site-nav">
+    <a class="site-name" href="https://alhassansahad.com/">Alhassan Sahad</a>
+    <nav aria-label="Project navigation">
+      <a href="https://alhassansahad.com/projects/">Projects</a>
+      <a href="https://alhassansahad.com/2026/12/28/visual-defect-detection.html">Write-up</a>
+      <a href="https://github.com/asahad/visual-defect-detection">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main>
+<h1>Visual Defect Detection</h1>
+<p>This demo uses a model trained on normal circuit board images to find unusual regions in new images. Select a board type and a sample from the test set, or upload an image of a similar board.</p>
 <section class="controls" aria-label="Inspection controls">
-<div><label for="category">Product family</label><select id="category"><option value="pcb1">PCB 1</option><option value="pcb2">PCB 2</option><option value="pcb3">PCB 3</option><option value="pcb4">PCB 4</option></select></div>
+<div><label for="category">Board type</label><select id="category"><option value="pcb1">PCB 1</option><option value="pcb2">PCB 2</option><option value="pcb3">PCB 3</option><option value="pcb4">PCB 4</option></select></div>
 <div><label for="sample">Held-out sample</label><select id="sample"></select></div>
-<div><label for="upload">Or upload a matching board image</label><input id="upload" type="file" accept="image/png,image/jpeg,image/webp"></div>
+<div><label for="upload">Upload an image (optional)</label><input id="upload" type="file" accept="image/png,image/jpeg,image/webp"></div>
 <button id="run">Inspect image</button></section>
 <div class="status" id="status" aria-live="polite">Loading model and examples…</div>
-<section class="result"><div class="verdict"><span class="eyebrow">MODEL DECISION</span><strong id="verdict">Not inspected</strong><span id="truth">—</span></div><div><span class="eyebrow">ANOMALY SCORE</span><strong id="score">—</strong><span id="threshold">Threshold —</span></div><div><span class="eyebrow">BROWSER INFERENCE</span><strong id="runtime">—</strong><span>Feature encoder + nearest neighbor</span></div></section>
-<section class="images"><figure><figcaption>Original input</figcaption><canvas id="original" width="224" height="224"></canvas></figure><figure><figcaption>Predicted anomaly heatmap</figcaption><canvas id="heatmap" width="224" height="224"></canvas><div class="scale"><span>Low</span><i></i><span>High</span></div></figure><figure><figcaption>Human-annotated mask <small>(test samples only)</small></figcaption><canvas id="mask" width="224" height="224"></canvas></figure></section>
+<section class="result"><div class="verdict"><span class="eyebrow">Decision</span><strong id="verdict">Not inspected</strong><span id="truth">-</span></div><div><span class="eyebrow">Anomaly score</span><strong id="score">-</strong><span id="threshold">Threshold -</span></div><div><span class="eyebrow">Inference time</span><strong id="runtime">-</strong><span>Encoder and patch retrieval</span></div></section>
+<section class="images"><figure><figcaption>Original input</figcaption><canvas id="original" width="224" height="224"></canvas></figure><figure><figcaption>Predicted heatmap</figcaption><canvas id="heatmap" width="224" height="224"></canvas><div class="scale"><span>Low</span><i></i><span>High</span></div></figure><figure><figcaption>Reference mask <small>(test samples only)</small></figcaption><canvas id="mask" width="224" height="224"></canvas></figure></section>
 <section class="details policy" id="policy" hidden><h2>Explore the inspection threshold</h2><p>Move the threshold to see the false-alarm versus missed-defect tradeoff on the held-out benchmark. This is a retrospective diagnostic, not a production operating point.</p><label for="cutoff">Review threshold <strong id="cutoffValue"></strong></label><input id="cutoff" type="range" min="0" max="1" step="0.001"><button id="resetCutoff" type="button">Reset to calibrated threshold</button><div id="policyStats" class="hint" aria-live="polite"></div></section>
-<p class="hint">The anomaly score is a feature-space distance, not a calibrated defect probability. Results apply only to the selected board family and similar acquisition conditions.</p>
+<p class="hint">The score measures how far local image features are from the normal reference bank. It is not a probability of a defect. Images are processed locally in your browser.</p>
 <section class="details"><h2>How it works</h2><ol><li>ImageNet-pretrained ResNet18 encodes the input into a spatial grid of patch embeddings.</li><li>Each patch is compared with 2,048 normal reference patches; larger distances indicate unfamiliar patterns.</li><li>The mean of the highest 1% of patch distances gives the inspection score. The threshold is selected on separate normal calibration images.</li></ol></section>
-<section class="details"><h2>Evaluation on official held-out images</h2><p>Image-level average precision and AUROC, with false alarms and missed defects at the fixed calibration policy. Not a production-certified quality gate.</p><div class="tablewrap"><table id="metrics"><thead><tr><th>Family</th><th>Test images</th><th>Global baseline AP</th><th>Patch AP</th><th>Patch AUROC</th><th>False alarm</th><th>Recall</th></tr></thead><tbody></tbody></table></div></section>
-<footer>Independent portfolio project • Alhassan Sahad<br>Source: <a href="https://github.com/amazon-science/spot-diff">VisA (Zou et al., ECCV 2022)</a>, CC BY 4.0. Sample images resized; masks downsampled for comparison. No affiliation with Amazon.</footer>
+<section class="details"><h2>Test results</h2><p>Image-level average precision and AUROC, with false alarms and missed defects at the fixed calibration policy. Not a production-certified quality gate.</p><div class="tablewrap"><table id="metrics"><thead><tr><th>Family</th><th>Test images</th><th>Global baseline AP</th><th>Patch AP</th><th>Patch AUROC</th><th>False alarm</th><th>Recall</th></tr></thead><tbody></tbody></table></div></section>
+<footer>Source: <a href="https://github.com/amazon-science/spot-diff">VisA (Zou et al., ECCV 2022)</a>, CC BY 4.0. Sample images resized; masks downsampled for comparison. Independent demonstration, not an Amazon product.</footer>
 </main></body></html>

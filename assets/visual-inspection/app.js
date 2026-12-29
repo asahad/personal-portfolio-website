@@ -18,7 +18,7 @@ async function bankFor(cat){
 function reset(){
  activeScore=null;activeMeta=null;$("policy").hidden=true;
  $("verdict").textContent="Not inspected";$("verdict").className="";
- $("score").textContent="—";$("runtime").textContent="—";$("threshold").textContent="Threshold —";$("truth").textContent="—";
+ $("score").textContent="-";$("runtime").textContent="-";$("threshold").textContent="Threshold -";$("truth").textContent="-";
  context("heatmap").clearRect(0,0,N,N);
 }
 async function chooseSample(){
